@@ -4,7 +4,7 @@
     '%@&*&@%'         | (__| | | | | | (_| | >  <
        \||/            \___|_| |_| |_|\__,_|/_/\_\
         ||
-   ~~~~~~~~~~~~        automations, ASCII art and a very white PC
+   ~~~~~~~~~~~~        automations, ASCII art and a nice PC
 </pre>
 
 I build automations with **n8n**, small tools for keyboards and mice, and things that draw in characters.
